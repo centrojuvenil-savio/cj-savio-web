@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>Página no encontrada | Centro Juvenil Savio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Rutas absolutas (con / delante): esta página puede salir en cualquier dirección. -->
+    <link rel="stylesheet" href="/styles.css" />
+    <style>
+      .error-hero {
+        padding-top: clamp(140px, 14vw, 186px);
+        padding-bottom: clamp(110px, 11vw, 150px);
+      }
+
+      .error-code {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: clamp(4px, 1vw, 12px);
+        margin-bottom: clamp(26px, 4vh, 44px);
+        color: var(--ink);
+        font-family: "Archivo Black", Impact, sans-serif;
+        font-size: clamp(8rem, 23vw, 15rem);
+        line-height: 0.8;
+      }
+
+      .error-ball {
+        width: 0.76em;
+        overflow: visible;
+      }
+
+      .error-ball .ball {
+        transform-origin: 50px 96px;
+        animation: ballBounce 720ms cubic-bezier(0.3, 0, 0.7, 1) 3;
+      }
+
+      .error-ball .shadow {
+        transform-origin: 50px 102px;
+        animation: ballShadow 720ms cubic-bezier(0.3, 0, 0.7, 1) 3;
+      }
+
+      .error-hero h1 {
+        max-width: 17ch;
+        margin: 0 auto 20px;
+        font-size: clamp(2.3rem, 5.4vw, 4.4rem);
+        text-wrap: balance;
+      }
+
+      .error-hero .hero-copy {
+        max-width: 44ch;
+        color: rgba(17, 17, 27, 0.8);
+      }
+
+      @keyframes ballBounce {
+        0%, 100% { transform: none; }
+        8%, 92% { transform: scale(1.06, 0.94); }
+        50% { transform: translateY(-24px) rotate(14deg); }
+      }
+
+      @keyframes ballShadow {
+        0%, 100% { transform: scaleX(1); }
+        50% { transform: scaleX(0.55); }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .error-ball .ball,
+        .error-ball .shadow {
+          animation: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="/" aria-label="Centro Juvenil Savio">
+        <img src="/assets/logo-inicio.png" alt="Centro Juvenil Savio" />
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" data-menu-toggle>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="main-nav" data-nav>
+        <a href="/#secciones">Secciones</a>
+        <a href="/#estilo">Estilo</a>
+        <a href="/#contacto">Contacto</a>
+        <a href="/tienda.html">Tienda online</a>
+        <a href="/canal-denuncias.html">Canal de denuncias</a>
+        <a href="https://confedonbosco.org/areaprivada/">Área privada</a>
+        <a class="nav-cta" href="/#apuntarse">Ven el sábado</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero error-hero">
+        <div class="hero-content">
+          <div class="error-code" aria-hidden="true">
+            <span>4</span>
+            <svg class="error-ball" viewBox="0 0 100 106">
+              <ellipse class="shadow" cx="50" cy="102" rx="32" ry="4" fill="#11111b" opacity="0.2" />
+              <g class="ball">
+                <clipPath id="ball-clip"><circle cx="50" cy="50" r="45" /></clipPath>
+                <circle cx="50" cy="50" r="45" fill="#fffdf2" />
+                <g clip-path="url(#ball-clip)" stroke="#11111b" stroke-width="5" stroke-linejoin="round">
+                  <path d="M50 50 C44 30 50 12 66 0 L110 0 L110 40 C90 32 68 36 50 50Z" fill="#f8493a" />
+                  <path d="M50 50 C68 36 90 32 110 40 L110 90 L84 100 C82 78 70 60 50 50Z" fill="#fffdf2" />
+                  <path d="M50 50 C70 60 82 78 84 100 L30 110 C24 88 32 66 50 50Z" fill="#68c1ec" />
+                  <path d="M50 50 C32 66 24 88 30 110 L-10 100 L-10 40 C8 54 30 58 50 50Z" fill="#fffdf2" />
+                  <path d="M50 50 C30 58 8 54 -10 40 L-10 -10 L66 0 C50 12 44 30 50 50Z" fill="#00469f" />
+                </g>
+                <circle cx="50" cy="50" r="45" fill="none" stroke="#11111b" stroke-width="6" />
+              </g>
+            </svg>
+            <span>4</span>
+          </div>
+          <h1>Este balón se ha ido fuera del patio.</h1>
+          <p class="hero-copy">
+            La página que buscas no existe o ha cambiado de sitio. Vuelve al inicio y seguimos jugando.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="/">Volver al inicio</a>
+            <a class="button secondary" href="/#contacto">Contacto</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <img src="/assets/centro-juvenil-white.png" alt="Centro Juvenil Savio" />
+      <p>Centro Juvenil Savio © 2026 · Salesianos Santo Domingo Savio <span aria-hidden="true">&hearts;</span></p>
+    </footer>
+
+    <script src="/script.js"></script>
+  </body>
+</html>
